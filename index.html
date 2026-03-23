@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrazComponentes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #f5f5f7;
+            color: #111;
+        }
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+            font-weight: 700;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #e0e0e0;
+        }
+        .hero img {
+            max-width: 600px;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2em;
+            max-width: 600px;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 60px 20px;
+        }
+        .product-card {
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 300px;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .product-card h3 {
+            margin: 15px 0 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: #555;
+        }
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BrazComp</h1> 
+        <nav>
+            <a href="#products">Produtos</a>
+            <a href="#about">Sobre</a>
+            <a href="#contact">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        
+        <h2>PCs de Alta Performance</h2>
+        <p>Descubra a experiência de performance, design e tecnologia em cada detalhe dos nossos computadores.</p>
+    </section>
+
+    <section class="products" id="products">
+        <div class="product-card">
+            <img src="pcforte.jpg" alt="PC Gamer">
+            <h3>PC Ultimate</h3>
+            <p>Ryzen 7 9800X3D / 32GB / 2TB M.2 / RTX 5080</p>
+        </div>
+        <div class="product-card">
+            <img src="Pcfraco.jpg" alt="PC Workstation">
+            <h3>PC Lite</h3>
+            <p>Ryzen 5 8400F / 16GB / SSD de 1TB / RTX 5060 8GB</p>
+        </div>
+        <div class="product-card">
+            <img src="pcgg1.webp" alt="PC Compacto">
+            <h3>PC Imperial</h3>
+            <p>Ryzen 7 5700X / 32GB / 1TB SSD / RTX 5070</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 BrazComp. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
